@@ -1,0 +1,61 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #16253F;
+  padding: 20px;
+  color: white;
+}
+
+header ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+#contenedor_grid {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 20px;
+}
+
+aside {
+  background-color: #E6EDF5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+main {
+  background-color: #F4F7FA;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#contenido_principal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+#contenido_principal article {
+  background-color: #DEE8F1;
+  padding: 20px;
+  border: 1px solid #B6C8DA;
+  border-radius: 10px;
+  text-align: center;
+}
+
+@media  screen and (max-width: 768px) {
+  #contenedor_grid {
+    grid-template-columns: 1fr;
+  }
+
+  #contenido_principal {
+    grid-template-columns: 1fr;
+  }
+}
