@@ -54,8 +54,16 @@ main {
   #contenedor_grid {
     grid-template-columns: 1fr;
   }
-
+  
   #contenido_principal {
     grid-template-columns: 1fr;
   }
+}
+
+footer {
+  display: grid;
+  background-color: #16253F;
+  color: white;
+  padding: 20px;
+  justify-content: center;
 }
